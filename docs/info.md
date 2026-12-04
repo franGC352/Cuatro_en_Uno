@@ -11,7 +11,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 HOW IT WORKS
 ============
-Four independent digital designs share the Tiny Tapeout interface. UIO7:UIO6 select 00 hydraulic fault, 01 XY pantograph, 10 velocity monitor, or 11 tank controller. Only the selected mode drives the dedicated outputs. Other sequential blocks are held in reset. Clock: 10 MHz. Tile request: 1x1 GF180MCU; physical fit not yet verified.
+Four independent digital designs share the Tiny Tapeout interface. UIO7:UIO6 select 00 hydraulic fault, 01 XY pantograph, 10 velocity monitor, or 11 tank controller. Only the selected mode drives the dedicated outputs. Other sequential blocks are held in reset. Clock: 10 MHz. Tile request: 1x1 GF180MCU.
 
 HOW TO TEST
 ===========
@@ -57,7 +57,7 @@ ORIGINAL PROJECTS
 
 CÓMO FUNCIONA
 =============
-Cuatro diseños digitales independientes comparten la interfaz de Tiny Tapeout. UIO7:UIO6 seleccionan el modo 00 (fallas hidráulicas), 01 (pantógrafo XY), 10 (monitor de velocidad) o 11 (controlador de tanque). Solo el modo seleccionado controla las salidas dedicadas. Los demás bloques secuenciales se mantienen en reinicio. Reloj: 10 MHz. Tile solicitado: 1x1 GF180MCU; aún no se ha verificado que el diseño quepa físicamente.
+Cuatro diseños digitales independientes comparten la interfaz de Tiny Tapeout. UIO7:UIO6 seleccionan el modo 00 (fallas hidráulicas), 01 (pantógrafo XY), 10 (monitor de velocidad) o 11 (controlador de tanque). Solo el modo seleccionado controla las salidas dedicadas. Los demás bloques secuenciales se mantienen en reinicio. Reloj: 10 MHz. Tile solicitado: 1x1 GF180MCU.
 
 CÓMO REALIZAR LAS PRUEBAS
 ========================
